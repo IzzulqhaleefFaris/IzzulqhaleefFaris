@@ -11,7 +11,7 @@ I enjoy building data-driven web applications and dashboards, and I’m currentl
  
 ## Tech Stack 🛠️ <br>
 🔹Frontend: HTML, CSS, JavaScript, Bootstrap, Laravel, React <br>
-🔹Backend: PHP, Node.js <br>
+🔹Backend: Python, PHP, Node.js <br>
 🔹Database: MySQL <br>
 🔹Data & Power BI (Dashboarding, DAX, Data Modeling) <br>
 <!-- Refer to GPRM Github Profile Maker -->
